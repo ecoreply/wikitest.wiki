@@ -1,4 +1,5 @@
 Welcome to the wikitest wiki!
+<markdown>
 
 | Pic | Hostname / IP | Purpose | Status | Hardware | Notes |
 | --- | --- | --- | --- | --- |
@@ -10,3 +11,5 @@ Welcome to the wikitest wiki!
 |  | Is | Some | [Display Test](a "Tooltip Yo") | Notes | |
 |  | Is | Some | [Display Test](a "Tooltip Yo") | Notes | |
 |  | Is | Some | [Display Test](a "Tooltip Yo") | Notes | |
+
+</markdown> 
