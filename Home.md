@@ -1,17 +1,76 @@
+| Rack 1 - fmt.1200.07.14 |
+|---|
 
 
 | Pic | Hostname / IP | Purpose | Status | Hardware | Notes |
 | --- | --- | --- | --- | --- | --- |
-|  | N/A | Long term MinIO storage | [Display Test](a "Tooltip Yo") | What happens if I just have like 100000 different things in the notes?  
-|  | Is | Some | [Display Test](a "Tooltip Yo") | Notes | |
-|  | Is | Some | [Display Test](a "Tooltip Yo") | Notes | |
-|  | Is | Some | [Display Test](a "Tooltip Yo") | Notes | |
-|  | Is | Some | [Display Test](a "Tooltip Yo") | Notes | | 
-|  | Is | Some | [Display Test](a "Tooltip Yo") | Notes | |
-|  | Is | Some | [Display Test](a "Tooltip Yo") | Notes | |
-|  | Is | Some | [Display Test](a "Tooltip Yo") | Notes | |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+
+| Rack 1 - fmt.1200.07.14 |
+|---|
 
 
----
+| Pic | Hostname / IP | Purpose | Status | Hardware | Notes |
+| --- | --- | --- | --- | --- | --- |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
 
-`This is some markdown`
+| Rack 1 - fmt.1200.07.14 |
+|---|
+
+
+| Pic | Hostname / IP | Purpose | Status | Hardware | Notes |
+| --- | --- | --- | --- | --- | --- |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+
+| Rack 1 - fmt.1200.07.14 |
+|---|
+
+
+| Pic | Hostname / IP | Purpose | Status | Hardware | Notes |
+| --- | --- | --- | --- | --- | --- |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+
+| Rack 1 - fmt.1200.07.14 |
+|---|
+
+
+| Pic | Hostname / IP | Purpose | Status | Hardware | Notes |
+| --- | --- | --- | --- | --- | --- |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+|  | N/A | Long term MinIO storage | Dead | [Display Test](a "Tooltip Yo") | Add some notes |
+
+
