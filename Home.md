@@ -14,3 +14,6 @@ Welcome to the wikitest wiki!
 
 </div>
 
+---
+
+`This is some markdown`
